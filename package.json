@@ -231,7 +231,7 @@
     "dompurify": "^3.5.1",
     "lodash": "^4.18.1",
     "test-exclude": {
-      "minimatch": "^11.0.8"
+      "minimatch": "^11.0.31"
     },
     "renderkid": {
       "css-select": "^7.0.0",
