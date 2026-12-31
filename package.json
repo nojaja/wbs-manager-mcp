@@ -2,7 +2,7 @@
   "name": "wbs-manager-mcp",
   "displayName": "WBS MCP",
   "description": "MCP-enabled VS Code extension for Work Breakdown Structure management",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "publisher": "nojaja",
   "license": "MIT",
   "repository": {
@@ -226,7 +226,7 @@
   },
   "overrides": {
     "css-what": "^8.1.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.20",
     "minimist": "^1.2.8",
     "dompurify": "^3.5.1",
     "lodash": "^4.18.1",
